@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+tests/
+logs/
+*.db
+*.db-shm
+*.db-wal
+.git/
+.gitignore
+README.md
